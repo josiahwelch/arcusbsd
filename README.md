@@ -1,16 +1,16 @@
-FreeBSD Source:
+ArcusBSD Source:
 ---------------
-This is the top level of the FreeBSD source directory.
+This is the top level of the ArcusBSD source directory.
 
-FreeBSD is an operating system used to power modern servers, desktops, and embedded platforms.
-A large community has continually developed it for more than thirty years.
-Its advanced networking, security, and storage features have made FreeBSD the platform of choice for many of the busiest web sites and most pervasive embedded networking and storage devices.
+ArcusBSD is a fork of FreeBSD. FreeBSD is an operating system used to power modern servers, desktops, and embedded platforms.
+A large community has continually developed FreeBSD for more than thirty years.
+Its advanced networking, security, and storage features have made FreeBSD and ArcusBSD the platform of choice for many of the busiest web sites and most pervasive embedded networking and storage devices.
 
 For copyright information, please see [the file COPYRIGHT](COPYRIGHT) in this directory.
 Additional copyright information also exists for some sources in this tree - please see the specific source directories for more information.
 
 The Makefile in this directory supports a number of targets for building components (or all) of the FreeBSD source tree.
-See build(7), config(8), [FreeBSD handbook on building userland](https://docs.freebsd.org/en/books/handbook/cutting-edge/#makeworld), and [Handbook for kernels](https://docs.freebsd.org/en/books/handbook/kernelconfig/) for more information, including setting make(1) variables.
+See build(7), config(8) for more information, including setting make(1) variables.
 
 For information on the CPU architectures and platforms supported by FreeBSD, see the [FreeBSD
 website's Platforms page](https://www.freebsd.org/platforms/).
@@ -41,5 +41,3 @@ Source Roadmap:
 | tools | Utilities for regression testing and miscellaneous tasks. |
 | usr.bin | User commands. |
 | usr.sbin | System administration commands. |
-
-For information on synchronizing your source tree with one or more of the FreeBSD Project's development branches, please see [FreeBSD Handbook](https://docs.freebsd.org/en/books/handbook/cutting-edge/#current-stable).
